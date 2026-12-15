@@ -72,7 +72,7 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const bk=c=>(OUT.find(o=>o[0]===c)||[0,'needs'])[1];
 const sum=l=>l.reduce((s,x)=>s+num(x.a),0);
 const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const defaults=()=>({name:'AJ’s Budget Planner',cur:'KSh',pct:{needs:50,growth:25,emerg:15,life:10},emMonths:5,emOpen:0,needsOv:0,tx:[],goals:[],wait:[],rev:'',bk:'',view:'dash',q:'',m:today().slice(0,7),rp:{k:'month',d:today()},f:{d:today(),t:'out',c:'Groceries',a:'',n:''},t:0});
+const defaults=()=>({name:'4G’s Budget Planner',cur:'KSh',pct:{needs:50,growth:25,emerg:15,life:10},emMonths:5,emOpen:0,needsOv:0,tx:[],goals:[],wait:[],rev:'',bk:'',view:'dash',q:'',m:today().slice(0,7),rp:{k:'month',d:today()},f:{d:today(),t:'out',c:'Groceries',a:'',n:''},t:0});
 let S=defaults();
 try{const r=JSON.parse(localStorage.getItem(KEY));if(r)S=Object.assign(defaults(),r)}catch(e){}
 const f=v=>S.cur+' '+num(v).toLocaleString(undefined,{maximumFractionDigits:2});
