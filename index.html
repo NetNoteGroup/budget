@@ -232,7 +232,7 @@ async function push(){
  if(S.snap!==today()){S.snap=today();await sb.from('budget_history').insert({user_id:USER.id,data:S})}
  sync='Saved to your database at '+new Date().toLocaleTimeString();stat();
 }
-function loginView(msg){$('app').innerHTML=`<div class="box" style="max-width:380px;margin:40px auto"><h2>AJ’s Budget Planner</h2><div class="note">Sign in to open your budget. Your data is stored in your own database.</div>
+function loginView(msg){$('app').innerHTML=`<div class="box" style="max-width:380px;margin:40px auto"><h2>4G’s Budget Planner</h2><div class="note">Sign in to open your budget. Your data is stored in your own database.</div>
  <div class="form" style="grid-template-columns:1fr;margin-top:12px"><label>Email<input id="em" type="email" autocomplete="username"></label><label>Password (6+ characters)<input id="pw" type="password" autocomplete="current-password"></label>
  <button class="p" data-a="signin">Sign in</button><button data-a="signup">Create account</button></div><div class="note" id="amsg" style="margin-top:8px">${msg||''}</div></div>`}
 async function auth(a){
