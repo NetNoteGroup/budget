@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>4G`s Budget Planner</title>
+<title>AJ’s Budget Planner</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#f3f5f1;--card:#fff;--ink:#1d2a24;--mute:#66736c;--line:#dde3dd;--acc:#0f766e;--good:#15803d;--bad:#c2410c;--soft:#e8efe9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -221,7 +221,7 @@ function draw(){
 }
 
 /* ---------- saving (Supabase database) ---------- */
-const SB_URL='https://ibrmmikkmztypzgdqajv.supabase.co/rest/v1/, sb_publishable_5RZBwjFoHgIhl0Fr8zdeeA_ASWbLeIK';
+const SB_URL='https://ibrmmikkmztypzgdqajv.supabase.co',SB_KEY='sb_publishable_5RZBwjFoHgIhl0Fr8zdeeA_ASWbLeIK';
 let sb=null,USER=null,loaded=false,tmr;
 function stat(){const e=$('sync');if(e)e.textContent=sync}
 function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}sync='Saving...';stat();clearTimeout(tmr);tmr=setTimeout(push,1000)}
