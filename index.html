@@ -237,7 +237,7 @@ function loginView(msg){$('app').innerHTML=`<div class="box" style="max-width:38
  <button class="p" data-a="signin">Sign in</button><button data-a="signup">Create account</button></div><div class="note" id="amsg" style="margin-top:8px">${msg||''}</div></div>`}
 async function auth(a){
  const email=$('em').value.trim(),password=$('pw').value;
- const r=a==='signup'?await sb.auth.signUp({email,password}):await sb.auth.signInWithPassword({email,password});
+ const r=a==='signup'?await sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}}):await sb.auth.signInWithPassword({email,password});
  if(r.error){$('amsg').textContent=r.error.message;return}
  if(!r.data.session){$('amsg').textContent='Check your email to confirm your account, then sign in.';return}
  await start(r.data.session.user);
